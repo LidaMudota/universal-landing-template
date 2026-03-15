@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<!-- Универсальный шаблон лендинга для быстрой адаптации под клиентов из разных ниш. -->
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Универсальный адаптивный шаблон лендинга на HTML, CSS и JavaScript для быстрого запуска проектов.">
+  <title>Universal Landing Template</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__container">
+      <a class="logo" href="#top" aria-label="На главную">ВашБренд</a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="main-menu" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#process">Этапы</a></li>
+          <li><a href="#cases">Кейсы</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a class="button button--small" href="#lead-form">Получить консультацию</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section class="hero" id="hero">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <p class="section-label">Готовый шаблон под ваш проект</p>
+          <h1>Помогаем быстро запустить понятный лендинг, который приводит заявки</h1>
+          <p class="hero__subtitle">Адаптируйте заголовки, услуги, кейсы и контакты под свою нишу — и получите рабочую страницу за короткий срок.</p>
+          <div class="hero__actions">
+            <a class="button" href="#lead-form">Оставить заявку</a>
+            <a class="button button--ghost" href="#services">Смотреть структуру</a>
+          </div>
+          <ul class="hero__benefits">
+            <li>Структура под большинство фриланс-заказов</li>
+            <li>Чистый код без лишних зависимостей</li>
+            <li>Легко менять тексты, цвета и блоки</li>
+          </ul>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="placeholder-box">
+            <span>Визуальный блок<br>под изображение / видео / макет</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Trust -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-label">О компании</p>
+        <h2>Почему клиенты выбирают нас и рекомендуют другим</h2>
+        <p class="section-text">Мы выстраиваем работу так, чтобы клиент видел прозрачный процесс, понятные сроки и измеримый результат на каждом этапе.</p>
+
+        <div class="grid grid--4">
+          <article class="card">
+            <h3>Прозрачные этапы</h3>
+            <p>Каждый шаг согласован заранее: от задачи до финальной передачи материалов.</p>
+          </article>
+          <article class="card">
+            <h3>Фокус на результате</h3>
+            <p>Приоритизируем решения, которые влияют на заявки, доверие и конверсию.</p>
+          </article>
+          <article class="card">
+            <h3>Гибкость под нишу</h3>
+            <p>Легко адаптируем подход под услуги, производство, обучение и локальный бизнес.</p>
+          </article>
+          <article class="card">
+            <h3>Поддержка после запуска</h3>
+            <p>Помогаем обновлять контент, усиливать оффер и поддерживать актуальность страницы.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <p class="section-label">Услуги / направления</p>
+        <h2>Выберите нужные направления и адаптируйте под свой проект</h2>
+        <div class="grid grid--3">
+          <article class="card">
+            <h3>Аналитика и упаковка</h3>
+            <p>Определяем ключевые смыслы, формируем оффер и структуру страницы.</p>
+          </article>
+          <article class="card">
+            <h3>Дизайн и вёрстка</h3>
+            <p>Создаём современный адаптивный интерфейс для разных устройств.</p>
+          </article>
+          <article class="card">
+            <h3>Контент и смыслы</h3>
+            <p>Пишем тексты, которые объясняют ценность и мотивируют оставить заявку.</p>
+          </article>
+          <article class="card">
+            <h3>Техническая настройка</h3>
+            <p>Подключаем базовый интерактив и подготавливаем проект к передаче.</p>
+          </article>
+          <article class="card">
+            <h3>Оптимизация конверсии</h3>
+            <p>Улучшаем ключевые блоки на основе поведения пользователей.</p>
+          </article>
+          <article class="card">
+            <h3>Сопровождение</h3>
+            <p>Обновляем материалы, тестируем гипотезы и поддерживаем рост результата.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section" id="process">
+      <div class="container">
+        <p class="section-label">Как мы работаем</p>
+        <h2>4 шага от запроса до запуска</h2>
+        <div class="steps">
+          <article class="step">
+            <span class="step__index">01</span>
+            <h3>Бриф и цели</h3>
+            <p>Фиксируем задачи, аудиторию, приоритеты и ожидаемый результат.</p>
+          </article>
+          <article class="step">
+            <span class="step__index">02</span>
+            <h3>Структура и контент</h3>
+            <p>Собираем блоки лендинга и формулируем понятные сообщения.</p>
+          </article>
+          <article class="step">
+            <span class="step__index">03</span>
+            <h3>Сборка и проверка</h3>
+            <p>Верстаем адаптивно, проверяем сценарии взаимодействия и форму.</p>
+          </article>
+          <article class="step">
+            <span class="step__index">04</span>
+            <h3>Запуск и развитие</h3>
+            <p>Передаём готовую страницу и планируем дальнейшие улучшения.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cases -->
+    <section class="section section--alt" id="cases">
+      <div class="container">
+        <p class="section-label">Кейсы / результаты</p>
+        <h2>Примеры изменений после обновления лендинга</h2>
+        <div class="grid grid--3">
+          <article class="card case-card">
+            <h3>Проект «Локальный сервис»</h3>
+            <p>Перестроили первый экран и оффер — выросла доля обращений с мобильных устройств.</p>
+          </article>
+          <article class="card case-card">
+            <h3>Проект «B2B решение»</h3>
+            <p>Добавили блок кейсов и процесс работы — повысилось качество входящих заявок.</p>
+          </article>
+          <article class="card case-card">
+            <h3>Проект «Образовательный продукт»</h3>
+            <p>Обновили CTA и структуру FAQ — сократилось количество однотипных вопросов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <p class="section-label">Отзывы</p>
+        <h2>Что говорят клиенты после запуска</h2>
+        <div class="grid grid--3">
+          <article class="card review-card">
+            <p>«Получили аккуратный лендинг, который легко дорабатывать под новые предложения. Всё понятно и без перегруза».</p>
+            <strong>— Руководитель направления</strong>
+          </article>
+          <article class="card review-card">
+            <p>«Понравилась структура: клиент сразу понимает, чем мы полезны и как оставить заявку. Конверсия стала стабильнее».</p>
+            <strong>— Владелец бизнеса</strong>
+          </article>
+          <article class="card review-card">
+            <p>«Шаблон быстро адаптировали под наш рынок. Запуск прошёл без задержек, команда осталась довольна».</p>
+            <strong>— Маркетолог компании</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <p class="section-label">FAQ</p>
+        <h2>Частые вопросы по запуску и адаптации</h2>
+
+        <div class="faq" data-accordion>
+          <article class="faq__item">
+            <button class="faq__question" type="button" aria-expanded="false">Можно ли использовать этот шаблон для любой ниши?</button>
+            <div class="faq__answer">
+              <p>Да. Шаблон сделан универсальным: меняете тексты, блоки, цвета и контакты под конкретный проект.</p>
+            </div>
+          </article>
+          <article class="faq__item">
+            <button class="faq__question" type="button" aria-expanded="false">Сколько времени занимает адаптация?</button>
+            <div class="faq__answer">
+              <p>Обычно базовая адаптация занимает от нескольких часов до пары дней, в зависимости от объёма контента.</p>
+            </div>
+          </article>
+          <article class="faq__item">
+            <button class="faq__question" type="button" aria-expanded="false">Можно ли расширять структуру дополнительными секциями?</button>
+            <div class="faq__answer">
+              <p>Да, секции независимы. Вы можете добавлять блоки с тарифами, командой, портфолио или квизом.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta" id="cta">
+      <div class="container cta__container">
+        <div>
+          <p class="section-label">Готовы стартовать?</p>
+          <h2>Соберём для вас лендинг, который можно показать клиенту уже на этой неделе</h2>
+          <p class="section-text">Оставьте заявку, и мы предложим оптимальную структуру под ваш формат услуг и аудиторию.</p>
+        </div>
+        <a class="button" href="#lead-form">Обсудить проект</a>
+      </div>
+    </section>
+
+    <!-- Form -->
+    <section class="section section--alt" id="lead-form">
+      <div class="container">
+        <p class="section-label">Форма заявки</p>
+        <h2>Расскажите о задаче и получите обратную связь</h2>
+        <form class="form" id="request-form" novalidate>
+          <div class="form__row">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" placeholder="Например, Алексей" required>
+            <small class="form__error" data-error-for="name"></small>
+          </div>
+
+          <div class="form__row">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" placeholder="Например, +7 900 000 00 00" required>
+            <small class="form__error" data-error-for="phone"></small>
+          </div>
+
+          <div class="form__row">
+            <label for="comment">Комментарий</label>
+            <textarea id="comment" name="comment" rows="4" placeholder="Кратко опишите задачу"></textarea>
+            <small class="form__error" data-error-for="comment"></small>
+          </div>
+
+          <div class="form__row form__row--checkbox">
+            <label>
+              <input id="agreement" name="agreement" type="checkbox" required>
+              Я согласен(а) на обработку данных и ознакомлен(а) с политикой конфиденциальности
+            </label>
+            <small class="form__error" data-error-for="agreement"></small>
+          </div>
+
+          <button class="button" type="submit">Отправить заявку</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <p class="section-label">Контакты</p>
+        <h2>Всегда на связи для новых задач</h2>
+        <div class="contacts">
+          <p><strong>Телефон:</strong> <a href="tel:+70000000000">+7 (000) 000-00-00</a></p>
+          <p><strong>Email:</strong> <a href="mailto:hello@yourbrand.ru">hello@yourbrand.ru</a></p>
+          <p><strong>Адрес:</strong> г. Ваш город, ул. Примерная, 10</p>
+          <p><strong>График:</strong> Пн–Пт, 09:00–18:00</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container footer__container">
+      <p>© <span id="year"></span> ВашБренд. Все права защищены.</p>
+      <ul class="footer__links">
+        <li><a href="#top">Наверх</a></li>
+        <li><a href="#lead-form">Оставить заявку</a></li>
+        <li><a href="#">Политика конфиденциальности</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
